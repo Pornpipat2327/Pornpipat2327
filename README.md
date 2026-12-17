@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Gaming Neon Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:7b2cbf,100:00f5d4&height=210&section=header&text=PORNPIPAT%20KUMLONG&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=%E2%9A%94%EF%B8%8F%20Full-Stack%20Developer%20%7C%20Web%20%26%20Mobile%20Crafter&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Pornpipat Kumlong Gaming Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:7b2cbf,100:00f5d4&height=210&section=header&text=PORNPIPAT%20KUMLONG&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=%E2%9A%94%EF%B8%8F%20Full-Stack%20Developer%20%7C%20Web%20%2B%20Mobile%20Crafter&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Pornpipat Kumlong Gaming Banner" />
 
 <!-- Cyber Typing Animation -->
 <a href="https://github.com/Pornpipat2327">
