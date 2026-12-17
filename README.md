@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Gaming Neon Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:7b2cbf,100:00f5d4&height=210&section=header&text=PORNPIPAT%20KUMLONG&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=%E2%9A%94%EF%B8%8F%20Full-Stack%20Developer%20%7C%20Web%20%2B%20Mobile%20Crafter&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Pornpipat Kumlong Gaming Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:7b2cbf,100:00f5d4&height=210&section=header&text=PORNPIPAT%20KUMLONG&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Web%20%2B%20Mobile%20Crafter&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Pornpipat Kumlong Gaming Banner" />
 
 <!-- Cyber Typing Animation -->
 <a href="https://github.com/Pornpipat2327">
@@ -26,19 +26,19 @@
 
 ---
 
-## 🕹️ Player Profile
+## Player Profile
 
 Welcome to my base! I am a **Full-Stack Developer** who enjoys building reliable, scalable, and user-centered applications—from crafting smooth mobile & web interfaces to architecting modular REST APIs and relational databases.
 
-- ⚡ **Main Quest:** End-to-end **TypeScript / JavaScript** applications, **React Native (Expo)** cross-platform apps, and **Node.js / Express** backends.
-- 🛡️ **Playstyle:** Clean architecture, maintainable code, input validation, automated migrations, and pragmatic performance tuning.
-- 🎯 **Party Status:** Looking for **Full-Stack Developer / Software Engineering** roles.
+- **Main Quest:** End-to-end **TypeScript / JavaScript** applications, **React Native (Expo)** cross-platform apps, and **Node.js / Express** backends.
+- **Playstyle:** Clean architecture, maintainable code, input validation, automated migrations, and pragmatic performance tuning.
+- **Party Status:** Looking for **Full-Stack Developer / Software Engineering** roles.
 
 ---
 
-## ⚔️ Inventory & Skill Tree
+## Inventory & Skill Tree
 
-**🗡️ Main Weapons (Languages)**
+**Main Weapons (Languages)**
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
@@ -46,7 +46,7 @@ Welcome to my base! I am a **Full-Stack Developer** who enjoys building reliable
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
 </p>
 
-**🎨 Frontend & Mobile Gear**
+**Frontend & Mobile Gear**
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
@@ -55,7 +55,7 @@ Welcome to my base! I am a **Full-Stack Developer** who enjoys building reliable
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 </p>
 
-**⚙️ Backend & Database Core**
+**Backend & Database Core**
 <p>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
@@ -65,7 +65,7 @@ Welcome to my base! I am a **Full-Stack Developer** who enjoys building reliable
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
 </p>
 
-**🧰 Support Tools & DevOps**
+**Support Tools & DevOps**
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
@@ -75,9 +75,9 @@ Welcome to my base! I am a **Full-Stack Developer** who enjoys building reliable
 
 ---
 
-## 🏆 Completed Quests (Featured Projects)
+## Completed Quests (Featured Projects)
 
-### Quest 01 · 🛒 Full-Stack E-Commerce App (`MyApp`)
+### Quest 01 · Full-Stack E-Commerce App (`MyApp`)
 *Cross-platform e-commerce mobile and web application with a modular REST API backend for product browsing, cart & checkout, and inventory management.*
 
 - **Architecture & Features:** Built a cross-platform client (iOS, Android, Web) using **Expo Router** and **TypeScript**, paired with a **Node.js / Express** backend (`Myapp-backend`) featuring JWT authentication, role-based access (`user`/`admin`), product CRUD, image uploads, shopping cart, coupons, checkout flow, and order tracking.
@@ -88,7 +88,7 @@ Welcome to my base! I am a **Full-Stack Developer** who enjoys building reliable
 
 <br/>
 
-### Quest 02 · 📊 HR Manager & Salary Analytics System (`Final-IP2026`)
+### Quest 02 · HR Manager & Salary Analytics System (`Final-IP2026`)
 *Full-stack HR management and salary analytics application featuring employee CRUD operations and automated K-Means salary tier clustering.*
 
 - **Architecture & Features:** Built an **Expo / React Native** frontend (Web & Mobile) connected to an **Express.js** REST API for authentication, employee directory management, status toggling (`Active` / `On Leave`), and interactive salary cluster visualization.
@@ -98,7 +98,7 @@ Welcome to my base! I am a **Full-Stack Developer** who enjoys building reliable
 
 ---
 
-## 📊 Player Stats & Achievements
+## Player Stats & Achievements
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Pornpipat2327&show_icons=true&theme=radical&hide_border=true&border_radius=10" alt="GitHub Stats" />
@@ -111,7 +111,7 @@ Welcome to my base! I am a **Full-Stack Developer** who enjoys building reliable
 
 ---
 
-## 🎮 Co-Op & Contact
+## Co-Op & Contact
 
 Ready to team up on engineering roles, technical discussions, or new projects:
 
